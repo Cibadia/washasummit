@@ -1,0 +1,82 @@
+poster.jpg
+```)
+4. Click **Commit changes**
+
+---
+
+# ✅ STEP 2 — Use this code to display the image
+
+Update your `index.html` with this version 👇
+
+```html
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Washa Summit 2026</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #111;
+      color: white;
+      text-align: center;
+    }
+    header {
+      background: #ff6a00;
+      padding: 20px;
+      font-size: 26px;
+      font-weight: bold;
+    }
+    .container {
+      padding: 20px;
+    }
+    img {
+      max-width: 100%;
+      height: auto;
+      border-radius: 10px;
+      margin-top: 20px;
+      box-shadow: 0 0 20px rgba(0,0,0,0.5);
+    }
+    .btn {
+      display: inline-block;
+      margin: 15px;
+      padding: 12px 20px;
+      background: #ff6a00;
+      color: white;
+      text-decoration: none;
+      border-radius: 5px;
+      font-weight: bold;
+    }
+    .btn:hover {
+      background: #e55d00;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  Washa Summit 2026
+</header>
+
+<div class="container">
+  <p>Découvrez notre affiche officielle :</p>
+
+  <!-- IMAGE -->
+  <img src="poster.jpg" alt="Washa Summit Poster">
+
+  <!-- BUTTONS -->
+  <div>
+    <a class="btn" href="poster.jpg" download>
+      Télécharger l'affiche
+    </a>
+
+    <a class="btn" href="#">
+      S'inscrire
+    </a>
+  </div>
+</div>
+
+</body>
+</html>
